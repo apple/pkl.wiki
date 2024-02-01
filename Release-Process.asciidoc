@@ -5,11 +5,11 @@
 
 == Before Release
 
-. pkl-lang/pkl-lang.github.io (main branch)
+. apple/pkl-lang.github.io (main branch)
 .. run `gw validateLocalSite`.
 ... It's okay if there are errors like `Unexpected HTTP status code 404 for external link https://pkl-lang.org/pkl/<new-version>-dev/...` because we do not publish docs for unreleased versions of Pkl.
 .. do a quick manual check of the generated site (esp. the release notes)
-. pkl-lang/pkl (main branch)
+. apple/pkl (main branch)
 .. gradle.properties: update `version` as necessary
 .. docs/antora.yml: update `version` (no suffix for release, `-rc.n` suffix for RC) and `prerelease` properties (`true` -> `false`)
 .. docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
@@ -21,23 +21,23 @@
 
 == Perform/Validate Release
 
-. pkl-lang/pkl
+. apple/pkl
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
 .. push to origin (`git push origin refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
-. pkl-lang/pkl-lang.github.io (main branch)
+. apple/pkl-lang.github.io (main branch)
 .. src/site-remote.yml: 
 ... If new major version: add new tag
 ... If new patch version: update the tag name of the major version (e.g. 0.24.0 -> 0.24.1)
 .. commit "Add x.y.z docs" and push to origin
 .. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
-. pkl-lang/pkl-examples (main branch)
+. apple/pkl-jvm-examples (main branch)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to origin
 . send Slack and email announcements
 
 == After Release
 
-. pkl-lang/pkl (main branch)
+. apple/pkl (main branch)
 .. docs/antora.yml: Update `version` (use -dev suffix) and `prerelease` properties (`false` -> `true`)
 .. docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
 .. gradle.properties: set `version` to next dev version (do not use -dev or -SNAPSHOT suffix)
