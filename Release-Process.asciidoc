@@ -24,13 +24,8 @@
 . apple/pkl
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
 .. push to origin (`git push origin refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
-. apple/pkl-lang.github.io (main branch)
-.. src/site-remote.yml: 
-... If new major version: add new tag
-... If new patch version: update the tag name of the major version (e.g. 0.24.0 -> 0.24.1)
-.. commit "Add x.y.z docs" and push to origin
 .. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
-. apple/pkl-jvm-examples (main branch)
+. apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to origin
 . send Slack and email announcements
