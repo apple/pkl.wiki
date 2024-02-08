@@ -28,7 +28,6 @@
 . apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to origin
-. send Slack and email announcements
 
 == After Release
 
