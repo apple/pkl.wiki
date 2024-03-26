@@ -23,11 +23,11 @@
 
 . apple/pkl
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
-.. push to origin (`git push origin refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
+.. push to upstream (`git push upstream refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
 .. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
 . apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
-.. make sure that `gw build` succeeds and push to origin
+.. make sure that `gw build` succeeds and push to upstream
 
 == After Release
 
@@ -41,6 +41,6 @@
 .. create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc
 .. update `docs/nav.adoc` and `docs/modules/release-notes/pages/index.adoc` to link to the next version
 .. to be on the safe side, do a file search for current release version and replace as necessary
-.. commit "Start next dev iteration", and push to origin
+.. commit "Start next dev iteration", and push to upstream
 . release new versions of pkl-spring, and pkl-intellij (update to latest version of Pkl)
 . release new versions of pkl-vscode, pkl-neovim if grammar has changed
