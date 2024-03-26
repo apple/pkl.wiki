@@ -31,16 +31,21 @@
 
 == After Release
 
-. apple/pkl (main branch)
-.. docs/antora.yml: Update `version` (use -dev suffix) and `prerelease` properties (`false` -> `true`)
-.. docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
+. If new minor release: 
+.. apple/pkl (main branch)
+... docs/antora.yml: Update `version` (use -dev suffix) and `prerelease` properties (`false` -> `true`)
+... docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
 .. gradle.properties: set `version` to next dev version (do not use -dev or -SNAPSHOT suffix)
-.. pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute (use `-dev` suffix)
-.. stdlib/: update `minPklVersion` of all stdlib modules (do not use `-dev` suffix)
-.. changelog.adoc: add the next release version and date
-.. create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc
-.. update `docs/nav.adoc` and `docs/modules/release-notes/pages/index.adoc` to link to the next version
-.. to be on the safe side, do a file search for current release version and replace as necessary
-.. commit "Start next dev iteration", and push to upstream
-. release new versions of pkl-spring, and pkl-intellij (update to latest version of Pkl)
-. release new versions of pkl-vscode, pkl-neovim if grammar has changed
+... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute (use `-dev` suffix)
+... stdlib/: update `minPklVersion` of all stdlib modules (do not use `-dev` suffix)
+... changelog.adoc: add the next release version and date
+... create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc
+... update `docs/nav.adoc` and `docs/modules/release-notes/pages/index.adoc` to link to the next version
+... to be on the safe side, do a file search for current release version and replace as necessary
+... commit "Start next dev iteration", and push to upstream
+.. release new versions of pkl-spring, and pkl-intellij (update to latest version of Pkl)
+.. release new versions of pkl-vscode, pkl-neovim if grammar has changed
+. If new patch release
+.. apple/pkl (main branch)
+... Cherry-pick commit that adds release notes for recently released patch to CHANGELOG
+... Submit PR and merge into `main`
