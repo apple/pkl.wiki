@@ -39,10 +39,65 @@
 ... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute (use `-dev` suffix)
 ... stdlib/: update `minPklVersion` of all stdlib modules (do not use `-dev` suffix)
 ... changelog.adoc: add the next release version and date
-... create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc
+... create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc with the following contents:
++
+----
+= Pkl 0.27 Release Notes
+:version: 0.27
+:version-minor: 0.27.0
+:release-date: TBD
+
+include::ROOT:partial$component-attributes.adoc[]
+
+Pkl {version} was released on {release-date}. +
+[.small]#The latest bugfix release is {version-minor}. (xref:changelog.adoc[All Versions])#
+
+The next release (0.28) is scheduled for ???..
+
+Please send feedback and questions to https://github.com/apple/pkl/discussions[GitHub Discussions], or submit an issue on https://github.com/apple/pkl/issues/new[Github]. +
+
+[small]#Pkl is hosted on https://github.com/apple/pkl[GitHub].
+To get started, follow xref:pkl-cli:index.adoc#installation[Installation].#
+
+== Highlights [small]#💖#
+
+News you don't want to miss.
+
+=== XXX
+
+== Noteworthy [small]#🎶#
+
+Ready when you need them.
+
+=== XXX
+
+== Breaking Changes [small]#💔#
+
+Things to watch out for when upgrading.
+
+=== XXX
+
+== Miscellaneous [small]#🐸#
+
+* XXX
+
+== Bugs fixed [small]#🐜#
+
+XXX Bugs down, Inbox Zero in sight ...
+
+[smaller]
+* XXX (https://github.com/apple/pkl/issues/new[XXX])
+
+== Contributors [small]#🙏#
+
+We would like to thank the contributors to this release (in alphabetical order):
+
+* XXX
+----
 ... update `docs/nav.adoc` and `docs/modules/release-notes/pages/index.adoc` to link to the next version
 ... to be on the safe side, do a file search for current release version and replace as necessary
 ... commit "Start next dev iteration", and push to upstream
+... create a branch, called `release/x.y` for the newly released version `x.y` off of the `"Prepare x.y.z release"` commit and push it
 .. release new versions of pkl-spring, and pkl-intellij (update to latest version of Pkl)
 .. release new versions of pkl-vscode, pkl-neovim if grammar has changed
 . If new patch release
