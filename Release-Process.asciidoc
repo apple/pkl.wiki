@@ -5,7 +5,7 @@
 
 == Before Release
 
-. apple/pkl-lang.github.io (main branch)
+. apple/pkl-lang.org (main branch)
 .. run `gw validateLocalSite`.
 ... It's okay if there are errors like `Unexpected HTTP status code 404 for external link https://pkl-lang.org/pkl/<new-version>-dev/...` because we do not publish docs for unreleased versions of Pkl.
 .. do a quick manual check of the generated site (esp. the release notes)
