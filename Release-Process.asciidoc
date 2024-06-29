@@ -1,23 +1,36 @@
 == Prerequisites
 
 * CI main builds are green
-* release notes and changelog update have been merged
+* If minor version:
+** Update docs/modules/release-notes/x.x.adoc with release notes
+** Submit PR targeting main branch and merge
+* If patch version
+** Update docs/modules/release-notes/CHANGELOG.adoc with release notes
+** Update docs/modules/release-notes/x.x.adoc with latest patch version
+** Submit PR targeting release/x.x branch and merge
 
 == Before Release
 
-. apple/pkl-lang.org (main branch)
+. apple/pkl-lang.org main branch (minor version), or release/x.x branch (patch version)
 .. run `gw validateLocalSite`.
 ... It's okay if there are errors like `Unexpected HTTP status code 404 for external link https://pkl-lang.org/pkl/<new-version>-dev/...` because we do not publish docs for unreleased versions of Pkl.
 .. do a quick manual check of the generated site (esp. the release notes)
-. apple/pkl (main branch)
-.. gradle.properties: update `version` as necessary
-.. docs/antora.yml: update `version` (no suffix for release, `-rc.n` suffix for RC) and `prerelease` properties (`true` -> `false`)
-.. docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
-.. docs/modules/release-notes/<current>.adoc: update `:version-minor` as necessary
-.. pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute
-.. to be on the safe side, do a file search for latest dev version and replace as necessary
-.. commit "Prepare x.y.z release" but do not push yet
-... avoids issue where docs build fails because main branch and tag have same Antora component version
+. Minor release:
+.. apple/pkl (main branch)
+... gradle.properties: update `version` as necessary
+... docs/antora.yml: update `version` (no suffix for release, `-rc.n` suffix for RC) and `prerelease` properties (`true` -> `false`)
+... docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
+... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute
+... to be on the safe side, do a file search for latest dev version and replace as necessary
+... commit "Prepare x.y.z release" but do not push yet
+.... avoids issue where docs build fails because main branch and tag have same Antora component version
+. Patch release:
+.. apple/pkl (release/x.x branch)
+... gradle.properties: update `version`
+... docs/antora.yml: update `version`
+... docs/modules/ROOT/partials/component-attributes.adoc: update `pkl-version-no-suffix`
+... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version`
+... Commit `"Prepare x.y.z release"` and push to upstream
 
 == Perform/Validate Release
 
