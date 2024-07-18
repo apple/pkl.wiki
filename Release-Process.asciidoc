@@ -38,7 +38,6 @@
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
 .. push to upstream (`git push upstream refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
 .. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
-.. manually upload jpkl to GitHub releases assets (still need to fix this, it should really be uploaded automatically)
 . apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to upstream
@@ -118,3 +117,8 @@ We would like to thank the contributors to this release (in alphabetical order):
 .. apple/pkl (main branch)
 ... Cherry-pick commit that adds release notes for recently released patch to CHANGELOG
 ... Submit PR and merge into `main`
+. Wait until jars are available on Maven Central
+.. Trigger CI for pkl-package-docs again to build the stdlib docs
+.. Manually upload jpkl as a GitHub Releases asset (we should really upload this as part of CI but still need to fix our release build)
+... Download `pkl-cli-java` from Maven Central, rename to `jpkl`
+... Edit the release, add `jpkl` as an asset
