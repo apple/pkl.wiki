@@ -41,7 +41,7 @@
 . apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to upstream
-. Wait until jars are available on Maven Central
+. Wait until jars are available on Maven Central (takes about 5 minutes after CI build is complete)
 .. Trigger CI for pkl-package-docs again to build the stdlib docs
 .. Manually upload jpkl as a GitHub Releases asset (we should really upload this as part of CI but still need to fix our release build)
 ... Download `pkl-cli-java` from Maven Central, rename to `jpkl`
