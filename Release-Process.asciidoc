@@ -38,6 +38,7 @@
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
 .. push to upstream (`git push upstream refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
 .. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
+.. manually upload jpkl to GitHub releases assets (still need to fix this, it should really be uploaded automatically)
 . apple/pkl-jvm-examples (main branch, if new minor version)
 .. update Pkl version (search and replace)
 .. make sure that `gw build` succeeds and push to upstream
