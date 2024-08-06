@@ -60,9 +60,9 @@
 ... create a new release notes file in docs/modules/release-notes/pages/<next-version>.adoc with the following contents:
 +
 ----
-= Pkl 0.27 Release Notes
-:version: 0.27
-:version-minor: 0.27.0
+= Pkl 0.XX Release Notes
+:version: 0.XX
+:version-minor: 0.XX.0
 :release-date: TBD
 
 include::ROOT:partial$component-attributes.adoc[]
@@ -70,7 +70,7 @@ include::ROOT:partial$component-attributes.adoc[]
 Pkl {version} was released on {release-date}. +
 [.small]#The latest bugfix release is {version-minor}. (xref:changelog.adoc[All Versions])#
 
-The next release (0.28) is scheduled for ???..
+The next release (0.XX) is scheduled for ???..
 
 Please send feedback and questions to https://github.com/apple/pkl/discussions[GitHub Discussions], or submit an issue on https://github.com/apple/pkl/issues/new[Github]. +
 
