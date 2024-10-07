@@ -21,6 +21,7 @@
 ... docs/antora.yml: update `version` (no suffix for release, `-rc.n` suffix for RC) and `prerelease` properties (`true` -> `false`)
 ... docs/modules/ROOT/partials/component-attributes.adoc: update top two properties
 ... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version` annotation attribute
+... jbang-catalog.json: update the version in the maven dependencies
 ... to be on the safe side, do a file search for latest dev version and replace as necessary
 ... commit "Prepare x.y.z release" but do not push yet
 .... avoids issue where docs build fails because main branch and tag have same Antora component version
@@ -30,6 +31,7 @@
 ... docs/antora.yml: update `version`
 ... docs/modules/ROOT/partials/component-attributes.adoc: update `pkl-version-no-suffix`
 ... pkl-core/src/main/java/org/pkl/core/runtime/VmLanguage.java: update `version`
+... jbang-catalog.json: update the version in the maven dependencies
 ... Commit `"Prepare x.y.z release"` and push to upstream
 
 == Perform/Validate Release
