@@ -38,11 +38,9 @@
 
 . apple/pkl
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
-.. push to upstream (`git push upstream refs/tags/x.y.z`) and wait for pkl-lang/pkl release build to finish
-.. once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
-. apple/pkl-jvm-examples (main branch, if new minor version)
-.. update Pkl version (search and replace)
-.. make sure that `gw build` succeeds and push to upstream
+.. push to upstream (`git push upstream refs/tags/x.y.z`) and monitor build of pkl-lang/pkl. After build complete:
+... create a branch, called `release/x.y` for the newly released version `x.y` off of the `"Prepare x.y.z release"` commit and push it
+... once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
 . Wait until jars are available on Maven Central (takes about 5 minutes after CI build is complete)
 .. Trigger CI for pkl-package-docs again to build the stdlib docs
 .. Manually upload jpkl as a GitHub Releases asset (we should really upload this as part of CI but still need to fix our release build)
@@ -117,9 +115,9 @@ We would like to thank the contributors to this release (in alphabetical order):
 ... update `docs/nav.adoc` and `docs/modules/release-notes/pages/index.adoc` to link to the next version
 ... to be on the safe side, do a file search for current release version and replace as necessary
 ... commit "Start next dev iteration", and push to upstream
-... create a branch, called `release/x.y` for the newly released version `x.y` off of the `"Prepare x.y.z release"` commit and push it
 .. release new versions of pkl-spring, and pkl-intellij (update to latest version of Pkl)
 .. release new versions of pkl-vscode, pkl-neovim if grammar has changed
+.. update Pkl version in pkl-jvm-examples
 . If new patch release
 .. apple/pkl (main branch)
 ... Cherry-pick commit that adds release notes for recently released patch to CHANGELOG
