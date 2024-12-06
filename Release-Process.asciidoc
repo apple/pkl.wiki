@@ -11,7 +11,7 @@
 
 == Before Release
 
-. apple/pkl-lang.org main branch (minor version), or release/x.x branch (patch version)
+. apple/pkl-lang.org `main` branch (minor version), or `release/x.x branch` (patch version)
 .. run `gw validateLocalSite`.
 ... It's okay if there are errors like `Unexpected HTTP status code 404 for external link https://pkl-lang.org/pkl/<new-version>-dev/...` because we do not publish docs for unreleased versions of Pkl.
 .. do a quick manual check of the generated site (esp. the release notes)
@@ -39,7 +39,7 @@
 . apple/pkl
 .. run `git tag -a x.y.z -m "Release version x.y.z"`
 .. push to upstream (`git push upstream refs/tags/x.y.z`) and monitor build of pkl-lang/pkl. After build complete:
-... create a branch, called `release/x.y` for the newly released version `x.y` off of the `"Prepare x.y.z release"` commit and push it
+... (when releasing a minor version) create a branch, called `release/x.y` for the newly released version `x.y` off of the `"Prepare x.y.z release"` commit and push it
 ... once CI build is complete, do a quick manual check of https://pkl-lang.org/main/current
 . Wait until jars are available on Maven Central (takes about 5 minutes after CI build is complete)
 .. Trigger CI for pkl-package-docs again to build the stdlib docs
