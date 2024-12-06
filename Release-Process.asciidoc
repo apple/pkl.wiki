@@ -2,12 +2,12 @@
 
 * CI main builds are green
 * If minor version:
-** Update docs/modules/release-notes/x.x.adoc with release notes
+** Update `docs/modules/release-notes/x.x.adoc` with release notes
 ** Submit PR targeting main branch and merge
 * If patch version
-** Update docs/modules/release-notes/CHANGELOG.adoc with release notes
-** Update docs/modules/release-notes/x.x.adoc with latest patch version
-** Submit PR targeting release/x.x branch and merge
+** Update `docs/modules/release-notes/pages/changelog.adoc` with release notes
+** Update `docs/modules/release-notes/pages/x.x.adoc` with latest patch version
+** Submit PR targeting `release/x.x` branch and merge
 
 == Before Release
 
