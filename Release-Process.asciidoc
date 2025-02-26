@@ -103,10 +103,9 @@ Things to watch out for when upgrading.
 
 == Bugs fixed [small]#🐜#
 
-XXX Bugs down, Inbox Zero in sight ...
+The following bugs have been fixed.
 
-[smaller]
-* XXX (https://github.com/apple/pkl/issues/new[XXX])
+* XXX (https://github.com/apple/pkl/issues/XXX[XXX])
 
 == Contributors [small]#🙏#
 
