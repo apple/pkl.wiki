@@ -123,4 +123,5 @@ We would like to thank the contributors to this release (in alphabetical order):
 .. apple/pkl (main branch)
 ... Cherry-pick commit that adds release notes for recently released patch to CHANGELOG
 ... Submit PR and merge into `main`
+... Update `jbang-catalog.json` with the new patch version and submit PR
 . Create announcement in https://github.com/apple/pkl/discussions/categories/announcements
