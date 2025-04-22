@@ -126,3 +126,9 @@ We would like to thank the contributors to this release (in alphabetical order):
 ... Submit PR and merge into `main`
 ... Update `jbang-catalog.json` with the new patch version and submit PR
 . Create announcement in https://github.com/apple/pkl/discussions/categories/announcements
+  with the title `Pkl X.Y.Z is released` and the following template:
+----
+Pkl X.Y.Z is released! This is a bugfix release.
+
+For changes, take a look at our [release notes](https://pkl-lang.org/main/current/release-notes/changelog.html#release-X.Y.Z).
+----
