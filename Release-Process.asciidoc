@@ -48,6 +48,8 @@
 .. Manually upload jpkl as a GitHub Releases asset (we should really upload this as part of CI but still need to fix our release build)
 ... Download `pkl-cli-java` from Maven Central, rename to `jpkl`
 ... Edit the release, add `jpkl` as an asset
+. apple/pkl-evolution
+.. Merge any SPICEs whose changes have landed.
 
 == After Release
 
