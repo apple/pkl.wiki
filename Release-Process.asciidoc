@@ -3,6 +3,7 @@
 * CI main builds are green
 * If minor version:
 ** Update `docs/modules/release-notes/x.x.adoc` with release notes
+** Update `docs/modules/release-notes/pages/changelog.adoc` with release date
 ** Submit PR targeting main branch and merge
 * If patch version
 ** Update `docs/modules/release-notes/pages/changelog.adoc` with release notes
